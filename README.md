@@ -3,7 +3,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0A9BFF&center=true&vCenter=true&width=720&lines=Hola%2C+soy+Dairon+Orejuela+%F0%9F%91%8B;Software+Developer;Web+%7C+Databases+%7C+Networking;AI-Assisted+Development)](https://git.io/typing-svg)
 
 <p>
-Estudiante de Ingeniería en Telecomunicaciones e Informática · UTCH<br/>
 Transformo ideas en soluciones funcionales combinando tecnología, lógica de programación y buen diseño.<br/>
 Integro herramientas de IA en mi flujo diario para investigar, depurar y documentar con mayor precisión.
 </p>
